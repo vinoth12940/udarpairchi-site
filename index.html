@@ -3,29 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0; url=support.html">
-<title>Udarpairchi</title>
-<meta name="description" content="Udarpairchi is a training, nutrition, and health companion. Find support and privacy policies for iPhone, iPad, and Android.">
+<title>Udarpairchi | Offline workouts and meal tracking for iPhone and iPad</title>
+<meta name="description" content="Free offline workout and meal tracking for iPhone and iPad. Five-day gym and home plans, 90 guided exercises, and on-device chat. No account, ads, or tracking.">
 <link rel="canonical" href="https://vinoth12940.github.io/udarpairchi-site/">
-<meta property="og:title" content="Udarpairchi">
-<meta property="og:description" content="Udarpairchi is a training, nutrition, and health companion. Find support and privacy policies for iPhone, iPad, and Android.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Udarpairchi">
+<meta property="og:title" content="Udarpairchi | Offline workouts and meal tracking">
+<meta property="og:description" content="Free five-day gym and home plans, a food log built on 13,679 USDA foods, and on-device chat for iPhone and iPad.">
 <meta property="og:url" content="https://vinoth12940.github.io/udarpairchi-site/">
 <meta property="og:image" content="https://vinoth12940.github.io/udarpairchi-site/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Udarpairchi — training, nutrition, and health">
-<meta property="og:site_name" content="Udarpairchi">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Udarpairchi">
-<meta name="twitter:description" content="Udarpairchi is a training, nutrition, and health companion. Find support and privacy policies for iPhone, iPad, and Android.">
+<meta name="twitter:title" content="Udarpairchi | Offline workouts and meal tracking">
+<meta name="twitter:description" content="Free five-day gym and home plans, a food log built on 13,679 USDA foods, and on-device chat for iPhone and iPad.">
 <meta name="twitter:image" content="https://vinoth12940.github.io/udarpairchi-site/og-image.png">
 <link rel="icon" href="https://vinoth12940.github.io/udarpairchi-site/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="https://vinoth12940.github.io/udarpairchi-site/favicon.ico" sizes="any">
 <link rel="icon" href="https://vinoth12940.github.io/udarpairchi-site/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="https://vinoth12940.github.io/udarpairchi-site/apple-touch-icon.png">
+<style>
+:root{--bg:#f3eddf;--surface:#faf7ee;--ink:#25251f;--muted:#55574b;--green:#285b48;--line:#d8d1bf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--green)}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.025em;line-height:1.1;margin:0 0 18px}
+h1{font-size:clamp(42px,6vw,76px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:25px;margin-bottom:10px}
+p{margin:0 0 16px}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;color:var(--ink)}.brand img{width:38px;height:38px;border-radius:9px}
+.links{display:flex;gap:24px;font-size:15px}.links a{color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:64px 0}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--green)}
+.lead{font-size:21px;color:var(--muted);max-width:570px;margin-bottom:28px}
+.button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:13px 25px;border-radius:999px;font-weight:650}
+.note{font-size:14px;color:var(--muted);margin:12px 0 0}
+.phone{display:block;width:100%;max-width:350px;margin:auto;border-radius:30px;border:8px solid #20251f;box-shadow:0 18px 40px rgba(30,35,25,.13)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.split.flip .visual{order:-1}.split .phone{max-width:320px}
+ul{padding-left:21px;color:var(--muted)}li{margin-bottom:9px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}.card p:last-child{margin:0}
+.muted{color:var(--muted)}.dark{background:#203f33;color:#f8f4e8;border:0;text-align:center}.dark p{color:#e4e6da}.dark .button{background:#f3eddf;color:#203f33}
+footer{padding:30px 0 40px;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer a{margin-right:18px}
+a:focus-visible{outline:3px solid #b36b00;outline-offset:4px}
+@media(max-width:760px){.links a:not(:last-child){display:none}.hero,.split{grid-template-columns:1fr;gap:40px}.hero{padding:40px 0}.split.flip .visual{order:0}.grid{grid-template-columns:1fr}section{padding:46px 0}.phone{max-width:290px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<a href="support.html">Udarpairchi support</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><img src="assets/icon.jpg" alt="" width="38" height="38">Udarpairchi</a>
+<div class="links"><a href="#meals">Meals</a><a href="#workouts">Workouts</a><a href="#privacy">Privacy</a><a href="https://apps.apple.com/app/id6815732289">Download</a></div>
+</nav></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<p class="eyebrow">Free for iPhone and iPad</p>
+<h1>Workouts and meals, tracked on your phone.</h1>
+<p class="lead">Udarpairchi combines five-day training plans, a food log, and on-device chat. It works offline, and you don't need to create an account.</p>
+<a class="button" href="https://apps.apple.com/app/id6815732289">Download on the App Store</a>
+<p class="note">Requires iOS or iPadOS 17 or later. No ads, no tracking.</p>
+</div>
+<img class="phone" src="assets/screen-1.jpg" alt="Udarpairchi Today screen showing a chest and triceps gym workout" width="552" height="1200">
+</div>
+
+<section id="meals"><div class="wrap split">
+<div>
+<h2>Calorie counts from USDA data</h2>
+<p class="muted">Type what you ate, like "2 roti and a bowl of dal", or take a photo of your plate. The on-device model identifies the foods and portions. The app then looks them up in its built-in database of 13,679 foods and 36,559 serving sizes from USDA FoodData Central.</p>
+<p class="muted">Portions estimated from photos and typical recipes can be off, so you can adjust any portion or swap the food. If a food isn't in the database, the app suggests alternatives or lets you enter it yourself.</p>
+</div>
+<div class="visual"><img class="phone" src="assets/screen-2.jpg" alt="On-device chat answering a question about the calories in a slice of pepperoni pizza" width="552" height="1200" loading="lazy"></div>
+</div></section>
+
+<section id="workouts"><div class="wrap split flip">
+<div>
+<h2>Train at the gym or at home</h2>
+<ul>
+<li>A five-day gym split with 52 exercises.</li>
+<li>Five home sessions with 28 exercises, using one pair of dumbbells and some floor space.</li>
+<li>Guided warm-ups and stretches with 10 moves.</li>
+<li>90 animated exercise guides, front and back muscle maps, set logging, spoken cues, and a rest timer.</li>
+</ul>
+<p class="muted">Pick your five training days. If you miss one, the same session is waiting for you next time.</p>
+</div>
+<div class="visual"><img class="phone" src="assets/screen-3.jpg" alt="Barbell squat guide showing the muscles worked and set progress" width="552" height="1200" loading="lazy"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Chat without Apple Intelligence, too</h2>
+<p class="muted">Choose which engine runs on your device. You can switch anytime from Chat.</p>
+<div class="grid">
+<article class="card"><h3>Smart Engine</h3><p class="muted">Built into the app and works on all supported devices. Meal photos use Apple Vision. No extra download.</p></article>
+<article class="card"><h3>Apple Intelligence</h3><p class="muted">Available on supported devices for chat on iOS 26 or later, and for meal photos on iOS 27 or later.</p></article>
+<article class="card"><h3>LFM3-VL-2B</h3><p class="muted">An optional local model for offline chat and meal photos, including on devices without Apple Intelligence. The download is about 1.25 GB.</p></article>
+</div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+<h2>Your records stay on your device</h2>
+<p class="muted">Workouts, meals, Health data, your cycle log, reminders, and chats stay on your iPhone or iPad. There are no accounts, ads, or tracking.</p>
+<div class="grid">
+<article class="card"><h3>Apple Health</h3><p class="muted">Optionally connect Apple Health to see steps, sleep, workouts, and other activity alongside your logs.</p></article>
+<article class="card"><h3>Daily progress</h3><p class="muted">Compare calories eaten and burned, log water and body weight, and add daily summary widgets to your Home Screen.</p></article>
+<article class="card"><h3>Reminders and deletion</h3><p class="muted">Set optional reminders to stand and drink water. Delete individual entries whenever you want, or delete the app to remove its local data.</p></article>
+</div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<h2>Download Udarpairchi</h2>
+<p>Udarpairchi (உடற்பயிற்சி) is Tamil for "exercise".</p>
+<a class="button" href="https://apps.apple.com/app/id6815732289">Download on the App Store</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="android-privacy.html">Android privacy</a><a href="https://vinoth12940.github.io/">Vinoth Rajalingam</a></div>
+<div>Nutrition data from USDA FoodData Central. General fitness and nutrition information, not medical advice.</div>
+</div></footer>
 </body>
 </html>
